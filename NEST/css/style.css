@@ -1,0 +1,98 @@
+/* =========================
+   HEADER & NAVBAR
+========================= */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* SAME COLOR FOR HEADER & FOOTER */
+.navbar{
+    background-color: #3f51b5;
+}
+
+/* Navbar spacing */
+.navbar {
+    padding: 15px 0;
+}
+
+/* Logo */
+.navbar-brand img {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+}
+
+/* NAVBAR LINKS */
+.navbar .nav-link,
+.navbar .navbar-brand {
+    color: #ffffff !important;
+    font-weight: 500;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+    color: #e0e0e0 !important;
+}
+
+/* =========================
+   HAMBURGER ICON (WHITE)
+========================= */
+
+/* Remove default border */
+.navbar-toggler {
+    border: 1px solid #ffffff;
+}
+
+/* Make hamburger icon white */
+.navbar-toggler-icon {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Cpath stroke='rgba(255,255,255,1)' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+}
+
+/* =========================
+   CONTACT BUTTON
+========================= */
+
+.contact-btn {
+    background-color: #1f2f6b;
+    color: #ffffff;
+    padding: 10px 22px;
+    border-radius: 25px;
+    font-weight: 600;
+    font-size: 14px;
+    border: none;
+    transition: all 0.3s ease;
+}
+
+.contact-btn:hover {
+    background-color: #0d1b4c;
+    transform: translateY(-1px);
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+.footer {
+    background-color: #2a3877;
+
+    color: #ffffff;
+    font-size: 14px;
+    margin-top: 40px;
+}
+
+.footer a {
+    color: #ffffff;
+    text-decoration: none;
+    margin: 0 4px;
+}
+
+.footer a:hover {
+    text-decoration: underline;
+}
+
+.footer hr {
+    border-top: 1px solid rgba(255, 255, 255, 0.4);
+}
